@@ -1,12 +1,12 @@
-# dArkOSen-R36 for Genuine Devices
+# DavOS, for the Rk3326 Family
 
 <p align="center">
-  <img width="640" height="480" alt="dArkOSen-boot" src="https://github.com/user-attachments/assets/f1a6fc0a-169e-429c-8f3f-fb97ea082740" />
+  <img width="640" height="480" alt="DavOS-boot-logo-4-3-01" src="https://github.com/user-attachments/assets/dee2ccc3-a952-4d46-b84e-469b1f0a4bbb" />
 </p>
 
-Built from dArkOS\_RG351MP\_trixie\_07262026.
+Built from dArkOSen_R36_11112026.
 
-**_A/B button swap has been enabled globally for this build. Use Button Mapper to restore defaults._**
+**_A/B button swap has been enabled globally for this build. You can change it back in Advanced Settings._**
 
 351Files and Files both have root access by default, *be careful!*
 
@@ -18,18 +18,14 @@ The dtb selector tool has been borrowed from dArkOSRE (credit to @southoz) but a
 
 Not all of the dtbs in the selector are supported models, they have been left in place for those who wish to tinker.
 
-Love dArkOSen and want to show your support? You can buy me a coffee. All proceeds go towards developing new updates and features and covering costs for things like SD cards and new consoles. I do this for the love of it - so donations are never expected but they will always be appreciated.
+Love DavOS and want to show your support? You can buy me a coffee. All proceeds go towards developing new updates and features and covering costs for things like SD cards and new consoles. I do this for the love of it - so donations are never expected but they will always be appreciated.
 
 [<img width="275" height="138" alt="ChatGPT Image Aug 11, 2026, 10_52_38 AM" src="https://github.com/user-attachments/assets/8680b713-26ad-4d3a-90ea-da1b27a0fe93" />](https://ko-fi.com/O8Z424G15Y)
-
-## Issues and Pull Requests
-
-Issues and Pull Requests will be closed for the foreseeable future. dArkOSen is dArkOS 'enhanced', not a new OS, so it comes with all the problems and issues inherited from dArkOS. Most emulator issues will simply have to wait for a fix to come from upstream. For now dArkOSen is intended primarily to solve compatibility issues with installing dArkOS on genuine devices, stabilize the system on genuine devices, and to add new features that solve common problems faced by power users.
 
 
 ## Compatibility
 
-dArkOSen is currently compatible with all genuine R36 devices.
+DavOS is currently compatible with all genuine R36 devices.
 
 **_It is now compatible with many clones, including the G80CA and Soy Sauce models._**
 
