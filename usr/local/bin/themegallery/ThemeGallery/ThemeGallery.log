@@ -1,0 +1,71 @@
+librga:RGA_GET_VERSION:4.00,4.000000 
+ctx=0x55bb4826b0,ctx->rgaFd=4 
+TIME                 LEVEL  MODULE      MESSAGE
+2026-12-15 00:54:20  INFO   sdl         SDL 2.32.10
+2026-12-15 00:54:21  INFO   video       opengles2 1024x768  scale 1.600000
+2026-12-15 00:54:21  INFO   settings    InvertButtons=true  ThemeSet=es-theme-retrodark
+2026-12-15 00:54:21  INFO   input       es_input.cfg: 1 joystick config(s)
+2026-12-15 00:54:21  INFO   input       device 'GO-Super Gamepad' buttons=17 hats=0 axes=4
+2026-12-15 00:54:21  INFO   paths       themes dir /roms/themes
+2026-12-15 00:54:21  INFO   paths       scan /roms/themes
+2026-12-15 00:54:21  INFO   paths       free 45.0 GB
+2026-12-15 00:54:21  WARN   config      [LCARS-p42] unknown category 'widescreen', using fcamod
+2026-12-15 00:54:21  INFO   config      theme es-theme-albedo  images=3
+2026-12-15 00:54:21  INFO   config      theme Alekfull-NX  images=3
+2026-12-15 00:54:21  INFO   config      theme Alekfull-SOLO-ArkOS  images=3
+2026-12-15 00:54:21  INFO   config      theme es-theme-animetaverse  images=3
+2026-12-15 00:54:21  INFO   config      theme ES-THEME-ARCADEPLANET  images=3
+2026-12-15 00:54:21  INFO   config      theme es-theme-ARC-S-Theme-Remix---The-RA-CFW  images=3
+2026-12-15 00:54:21  INFO   config      theme Art-Book-Next-ES-Demake  images=3
+2026-12-15 00:54:21  INFO   config      theme Alekfull-ARTFLIX  images=3
+2026-12-15 00:54:21  INFO   config      theme ARTFLIX-Cobalto  images=3
+2026-12-15 00:54:21  INFO   config      theme atlas-es  images=2
+2026-12-15 00:54:21  INFO   config      theme es-theme-base-text  images=2
+2026-12-15 00:54:21  INFO   config      theme canvas-es  images=3
+2026-12-15 00:54:21  INFO   config      theme es-theme-ChicueloAP  images=2
+2026-12-15 00:54:21  INFO   config      theme es-theme-CODY-DARKTECK  images=3
+2026-12-15 00:54:21  INFO   config      theme es-theme-CODY-DESTROY-THE-RG351V  images=2
+2026-12-15 00:54:21  INFO   config      theme es-theme-CODY-FLUX  images=3
+2026-12-15 00:54:21  INFO   config      theme es-theme-CODY-FUCKYPLASTICS  images=3
+2026-12-15 00:54:21  INFO   config      theme es-theme-colorful-v2  images=3
+2026-12-15 00:54:21  INFO   config      theme amberelec-crazyboy  images=3
+2026-12-15 00:54:21  INFO   config      theme es-theme-Cyber2077  images=2
+2026-12-15 00:54:21  INFO   config      theme es-theme-elementerial  images=3
+2026-12-15 00:54:21  INFO   config      theme es-theme-EpicAeolus  images=2
+2026-12-15 00:54:21  INFO   config      theme Epic-Cody-V2  images=2
+2026-12-15 00:54:21  INFO   config      theme es-theme-epicnoir  images=3
+2026-12-15 00:54:21  INFO   config      theme es-theme-farfenkugell_crystal  images=3
+2026-12-15 00:54:21  INFO   config      theme es-theme-farfenkugell_lazy  images=3
+2026-12-15 00:54:21  INFO   config      theme es-theme-freeplay  images=3
+2026-12-15 00:54:21  INFO   config      theme es-theme-gbz35_mod  images=3
+2026-12-15 00:54:21  INFO   config      theme iconic-es  images=3
+2026-12-15 00:54:21  INFO   config      theme es-theme-lcars-p42  images=2
+2026-12-15 00:54:21  INFO   config      theme LethalTheme-ES  images=3
+2026-12-15 00:54:21  INFO   config      theme es-theme-magical-pixel  images=3
+2026-12-15 00:54:21  INFO   config      theme es-theme-minimal  images=3
+2026-12-15 00:54:21  INFO   config      theme es-theme-minimal-arkos  images=3
+2026-12-15 00:54:21  INFO   config      theme es-theme-nes-box  images=3
+2026-12-15 00:54:21  INFO   config      theme es-theme-pixel  images=3
+2026-12-15 00:54:21  INFO   config      theme es-theme-replica  images=3
+2026-12-15 00:54:21  INFO   config      theme es-theme-retrodark  images=3
+2026-12-15 00:54:21  INFO   config      theme es-theme-retrofix-mini  images=3
+2026-12-15 00:54:21  INFO   config      theme es-theme-RetroNeon  images=3
+2026-12-15 00:54:21  INFO   config      theme RetroVerse-Batocera-Theme  images=3
+2026-12-15 00:54:21  INFO   config      theme es-theme-sagaartbook  images=3
+2026-12-15 00:54:21  INFO   config      theme es-theme-sagabox  images=3
+2026-12-15 00:54:21  INFO   config      theme es-theme-sagamodern  images=3
+2026-12-15 00:54:21  INFO   config      theme es-theme-saganx  images=3
+2026-12-15 00:54:21  INFO   config      theme es-theme-steamdeck  images=2
+2026-12-15 00:54:21  INFO   config      theme es-theme-switch  images=3
+2026-12-15 00:54:21  INFO   config      theme techdweeb-es  images=3
+2026-12-15 00:54:21  INFO   config      theme es-theme-basic  images=3
+2026-12-15 00:54:21  INFO   config      theme es-theme-xmb-darkosen  images=3
+2026-12-15 00:54:21  INFO   config      theme es-theme-xmb-fcamod  images=2
+2026-12-15 00:54:21  INFO   config      theme amberelec-351noir  images=3
+2026-12-15 00:54:21  INFO   config      theme amberelec-8bit  images=3
+2026-12-15 00:54:21  INFO   config      53 theme(s) loaded
+2026-12-15 00:54:21  INFO   config      /usr/local/bin/themegallery/ThemeGallery/themegallery.cfg not found, using defaults
+2026-12-15 00:54:21  INFO   paths       found /roms/themes/art-book-next-es-demake for Art-Book-Next-ES-Demake
+2026-12-15 00:54:21  INFO   net         online (HTTP 200)
+2026-12-15 00:54:21  INFO   update      latest release v1.0.5
+2026-12-15 00:54:21  INFO   update      up to date (v1.0.5)

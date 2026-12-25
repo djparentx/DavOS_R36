@@ -2421,3 +2421,135 @@ msgstr "안개"
 #:
 msgid "VOLUME"
 msgstr "음량"
+
+#:
+msgid "THEME GALLERY"
+msgstr "테마 갤러리"
+
+#:
+msgid "BLUETOOTH SETTINGS"
+msgstr "블루투스 설정"
+
+#:
+msgid "SHOW BLUETOOTH"
+msgstr "블루투스 표시"
+
+#:
+msgid "BLUETOOTH DISABLED"
+msgstr "블루투스가 꺼져 있습니다"
+
+#:
+msgid "ENABLE IT FIRST"
+msgstr "먼저 켜 주세요"
+
+#:
+msgid "CURRENT DEVICE"
+msgstr "현재 기기"
+
+#:
+msgid "DEVICE MAC"
+msgstr "기기 MAC"
+
+#:
+msgid "DEVICE TYPE"
+msgstr "기기 유형"
+
+#:
+msgid "BLUETOOTH ENABLED"
+msgstr "블루투스 켜기"
+
+#:
+msgid "SCAN FOR DEVICES"
+msgstr "기기 검색"
+
+#:
+msgid "CONNECT KNOWN DEVICE"
+msgstr "등록된 기기 연결"
+
+#:
+msgid "DISCONNECT DEVICE"
+msgstr "기기 연결 해제"
+
+#:
+msgid "FORGET DEVICE"
+msgstr "기기 삭제"
+
+#:
+msgid "SCANNING FOR BLUETOOTH DEVICES"
+msgstr "블루투스 기기 검색 중"
+
+#:
+msgid "UNKNOWN"
+msgstr "알 수 없음"
+
+#:
+msgid "NO DEVICES FOUND"
+msgstr "기기를 찾을 수 없습니다"
+
+#:
+msgid "BLUETOOTH NEARBY"
+msgstr "주변 블루투스"
+
+#:
+msgid "RESCAN"
+msgstr "다시 검색"
+
+#:
+msgid "DEVICE"
+msgstr "기기"
+
+#:
+msgid "UNABLE TO CONNECT TO"
+msgstr "연결할 수 없습니다:"
+
+#:
+msgid "ENSURE DEVICE IS IN PAIRING MODE"
+msgstr "기기가 페어링 모드인지 확인하세요"
+
+#:
+msgid "NO KNOWN DEVICES"
+msgstr "등록된 기기가 없습니다"
+
+#:
+msgid "NOTHING IS CONNECTED"
+msgstr "연결된 기기가 없습니다"
+
+#:
+msgid "DISCONNECTING"
+msgstr "연결 해제 중"
+
+#:
+msgid "DISCONNECTED"
+msgstr "연결이 해제되었습니다"
+
+#:
+msgid "UNABLE TO DISCONNECT"
+msgstr "연결을 해제할 수 없습니다"
+
+#:
+msgid "NOTHING TO DELETE"
+msgstr "삭제할 항목이 없습니다"
+
+#:
+msgid "DEVICE FORGOTTEN"
+msgstr "기기가 삭제되었습니다"
+
+#:
+msgid "BLUETOOTH SCRIPTS NOT FOUND"
+msgstr "블루투스 스크립트를 찾을 수 없습니다"
+
+#:
+msgid "INTERNET REQUIRED"
+msgstr "인터넷 연결이 필요합니다"
+
+#:
+msgid "CONNECT TO A NETWORK TO INSTALL BLUETOOTH COMPONENTS"
+msgstr "블루투스 구성 요소를 설치하려면 네트워크에 연결하세요"
+
+#:
+msgid "BLUETOOTH INSTALL FAILED"
+msgstr "블루투스 설치에 실패했습니다"
+
+#:
+msgid "BLUETOOTH INSTALLED"
+msgstr "블루투스가 설치되었습니다"

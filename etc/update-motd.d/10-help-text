@@ -1,0 +1,5 @@
+#!/bin/bash
+printf "\n"
+printf " * DavOS Documentation:          https://github.com/djparentx/DavOS_R36/wiki\n"
+printf " * Debian Reference:             https://www.debian.org/doc/manuals/debian-reference/index.en.html\n"
+printf "\n"

@@ -2166,3 +2166,135 @@ msgstr "霧"
 #:
 msgid "VOLUME"
 msgstr "音量"
+
+#:
+msgid "THEME GALLERY"
+msgstr "テーマギャラリー"
+
+#:
+msgid "BLUETOOTH SETTINGS"
+msgstr "Bluetooth設定"
+
+#:
+msgid "SHOW BLUETOOTH"
+msgstr "Bluetoothを表示"
+
+#:
+msgid "BLUETOOTH DISABLED"
+msgstr "Bluetoothは無効です"
+
+#:
+msgid "ENABLE IT FIRST"
+msgstr "先に有効にしてください"
+
+#:
+msgid "CURRENT DEVICE"
+msgstr "現在のデバイス"
+
+#:
+msgid "DEVICE MAC"
+msgstr "デバイスMAC"
+
+#:
+msgid "DEVICE TYPE"
+msgstr "デバイスの種類"
+
+#:
+msgid "BLUETOOTH ENABLED"
+msgstr "Bluetooth有効"
+
+#:
+msgid "SCAN FOR DEVICES"
+msgstr "デバイスをスキャン"
+
+#:
+msgid "CONNECT KNOWN DEVICE"
+msgstr "登録済みデバイスに接続"
+
+#:
+msgid "DISCONNECT DEVICE"
+msgstr "デバイスを切断"
+
+#:
+msgid "FORGET DEVICE"
+msgstr "デバイスを削除"
+
+#:
+msgid "SCANNING FOR BLUETOOTH DEVICES"
+msgstr "Bluetoothデバイスをスキャン中"
+
+#:
+msgid "UNKNOWN"
+msgstr "不明"
+
+#:
+msgid "NO DEVICES FOUND"
+msgstr "デバイスが見つかりません"
+
+#:
+msgid "BLUETOOTH NEARBY"
+msgstr "近くのBluetooth"
+
+#:
+msgid "RESCAN"
+msgstr "再スキャン"
+
+#:
+msgid "DEVICE"
+msgstr "デバイス"
+
+#:
+msgid "UNABLE TO CONNECT TO"
+msgstr "接続できません:"
+
+#:
+msgid "ENSURE DEVICE IS IN PAIRING MODE"
+msgstr "デバイスがペアリングモードか確認してください"
+
+#:
+msgid "NO KNOWN DEVICES"
+msgstr "登録済みデバイスはありません"
+
+#:
+msgid "NOTHING IS CONNECTED"
+msgstr "接続されているものはありません"
+
+#:
+msgid "DISCONNECTING"
+msgstr "切断中"
+
+#:
+msgid "DISCONNECTED"
+msgstr "切断しました"
+
+#:
+msgid "UNABLE TO DISCONNECT"
+msgstr "切断できません"
+
+#:
+msgid "NOTHING TO DELETE"
+msgstr "削除するものがありません"
+
+#:
+msgid "DEVICE FORGOTTEN"
+msgstr "デバイスを削除しました"
+
+#:
+msgid "BLUETOOTH SCRIPTS NOT FOUND"
+msgstr "Bluetoothスクリプトが見つかりません"
+
+#:
+msgid "INTERNET REQUIRED"
+msgstr "インターネット接続が必要です"
+
+#:
+msgid "CONNECT TO A NETWORK TO INSTALL BLUETOOTH COMPONENTS"
+msgstr "Bluetoothコンポーネントをインストールするにはネットワークに接続してください"
+
+#:
+msgid "BLUETOOTH INSTALL FAILED"
+msgstr "Bluetoothのインストールに失敗しました"
+
+#:
+msgid "BLUETOOTH INSTALLED"
+msgstr "Bluetoothをインストールしました"

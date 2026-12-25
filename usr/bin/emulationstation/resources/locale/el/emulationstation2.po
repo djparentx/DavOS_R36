@@ -3105,3 +3105,135 @@ msgstr "ΟΜΙΧΛΗ"
 #:
 msgid "VOLUME"
 msgstr "ΕΝΤΑΣΗ"
+
+#:
+msgid "THEME GALLERY"
+msgstr "ΓΚΑΛΕΡΙ ΘΕΜΑΤΩΝ"
+
+#:
+msgid "BLUETOOTH SETTINGS"
+msgstr "ΡΥΘΜΙΣΕΙΣ BLUETOOTH"
+
+#:
+msgid "SHOW BLUETOOTH"
+msgstr "ΕΜΦΑΝΙΣΗ BLUETOOTH"
+
+#:
+msgid "BLUETOOTH DISABLED"
+msgstr "ΤΟ BLUETOOTH ΕΙΝΑΙ ΑΠΕΝΕΡΓΟΠΟΙΗΜΕΝΟ"
+
+#:
+msgid "ENABLE IT FIRST"
+msgstr "ΕΝΕΡΓΟΠΟΙΗΣΤΕ ΤΟ ΠΡΩΤΑ"
+
+#:
+msgid "CURRENT DEVICE"
+msgstr "ΤΡΕΧΟΥΣΑ ΣΥΣΚΕΥΗ"
+
+#:
+msgid "DEVICE MAC"
+msgstr "MAC ΣΥΣΚΕΥΗΣ"
+
+#:
+msgid "DEVICE TYPE"
+msgstr "ΤΥΠΟΣ ΣΥΣΚΕΥΗΣ"
+
+#:
+msgid "BLUETOOTH ENABLED"
+msgstr "BLUETOOTH ΕΝΕΡΓΟ"
+
+#:
+msgid "SCAN FOR DEVICES"
+msgstr "ΑΝΑΖΗΤΗΣΗ ΣΥΣΚΕΥΩΝ"
+
+#:
+msgid "CONNECT KNOWN DEVICE"
+msgstr "ΣΥΝΔΕΣΗ ΓΝΩΣΤΗΣ ΣΥΣΚΕΥΗΣ"
+
+#:
+msgid "DISCONNECT DEVICE"
+msgstr "ΑΠΟΣΥΝΔΕΣΗ ΣΥΣΚΕΥΗΣ"
+
+#:
+msgid "FORGET DEVICE"
+msgstr "ΞΕΧΑΣΤΕ ΤΗ ΣΥΣΚΕΥΗ"
+
+#:
+msgid "SCANNING FOR BLUETOOTH DEVICES"
+msgstr "ΑΝΑΖΗΤΗΣΗ ΣΥΣΚΕΥΩΝ BLUETOOTH"
+
+#:
+msgid "UNKNOWN"
+msgstr "ΑΓΝΩΣΤΟ"
+
+#:
+msgid "NO DEVICES FOUND"
+msgstr "ΔΕΝ ΒΡΕΘΗΚΑΝ ΣΥΣΚΕΥΕΣ"
+
+#:
+msgid "BLUETOOTH NEARBY"
+msgstr "BLUETOOTH ΚΟΝΤΑ"
+
+#:
+msgid "RESCAN"
+msgstr "ΕΠΑΝΑΛΗΠΤΙΚΗ ΑΝΑΖΗΤΗΣΗ"
+
+#:
+msgid "DEVICE"
+msgstr "ΣΥΣΚΕΥΗ"
+
+#:
+msgid "UNABLE TO CONNECT TO"
+msgstr "ΑΔΥΝΑΜΙΑ ΣΥΝΔΕΣΗΣ ΜΕ"
+
+#:
+msgid "ENSURE DEVICE IS IN PAIRING MODE"
+msgstr "ΒΕΒΑΙΩΘΕΙΤΕ ΟΤΙ Η ΣΥΣΚΕΥΗ ΕΙΝΑΙ ΣΕ ΛΕΙΤΟΥΡΓΙΑ ΣΥΖΕΥΞΗΣ"
+
+#:
+msgid "NO KNOWN DEVICES"
+msgstr "ΔΕΝ ΥΠΑΡΧΟΥΝ ΓΝΩΣΤΕΣ ΣΥΣΚΕΥΕΣ"
+
+#:
+msgid "NOTHING IS CONNECTED"
+msgstr "ΔΕΝ ΥΠΑΡΧΕΙ ΣΥΝΔΕΔΕΜΕΝΗ ΣΥΣΚΕΥΗ"
+
+#:
+msgid "DISCONNECTING"
+msgstr "ΑΠΟΣΥΝΔΕΣΗ"
+
+#:
+msgid "DISCONNECTED"
+msgstr "ΑΠΟΣΥΝΔΕΘΗΚΕ"
+
+#:
+msgid "UNABLE TO DISCONNECT"
+msgstr "ΑΔΥΝΑΜΙΑ ΑΠΟΣΥΝΔΕΣΗΣ"
+
+#:
+msgid "NOTHING TO DELETE"
+msgstr "ΔΕΝ ΥΠΑΡΧΕΙ ΤΙΠΟΤΑ ΠΡΟΣ ΔΙΑΓΡΑΦΗ"
+
+#:
+msgid "DEVICE FORGOTTEN"
+msgstr "Η ΣΥΣΚΕΥΗ ΞΕΧΑΣΤΗΚΕ"
+
+#:
+msgid "BLUETOOTH SCRIPTS NOT FOUND"
+msgstr "ΤΑ SCRIPTS BLUETOOTH ΔΕΝ ΒΡΕΘΗΚΑΝ"
+
+#:
+msgid "INTERNET REQUIRED"
+msgstr "ΑΠΑΙΤΕΙΤΑΙ ΙΝΤΕΡΝΕΤ"
+
+#:
+msgid "CONNECT TO A NETWORK TO INSTALL BLUETOOTH COMPONENTS"
+msgstr "ΣΥΝΔΕΘΕΙΤΕ ΣΕ ΔΙΚΤΥΟ ΓΙΑ ΝΑ ΕΓΚΑΤΑΣΤΗΣΕΤΕ ΤΑ ΣΥΣΤΑΤΙΚΑ BLUETOOTH"
+
+#:
+msgid "BLUETOOTH INSTALL FAILED"
+msgstr "Η ΕΓΚΑΤΑΣΤΑΣΗ BLUETOOTH ΑΠΕΤΥΧΕ"
+
+#:
+msgid "BLUETOOTH INSTALLED"
+msgstr "ΤΟ BLUETOOTH ΕΓΚΑΤΑΣΤΑΘΗΚΕ"

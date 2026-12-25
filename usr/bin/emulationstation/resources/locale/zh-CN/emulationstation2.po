@@ -4317,3 +4317,135 @@ msgstr "闪烁"
 #:
 msgid "FOG"
 msgstr "雾"
+
+#:
+msgid "THEME GALLERY"
+msgstr "主题画廊"
+
+#:
+msgid "BLUETOOTH SETTINGS"
+msgstr "蓝牙设置"
+
+#:
+msgid "SHOW BLUETOOTH"
+msgstr "显示蓝牙"
+
+#:
+msgid "BLUETOOTH DISABLED"
+msgstr "蓝牙已禁用"
+
+#:
+msgid "ENABLE IT FIRST"
+msgstr "请先启用"
+
+#:
+msgid "CURRENT DEVICE"
+msgstr "当前设备"
+
+#:
+msgid "DEVICE MAC"
+msgstr "设备 MAC"
+
+#:
+msgid "DEVICE TYPE"
+msgstr "设备类型"
+
+#:
+msgid "BLUETOOTH ENABLED"
+msgstr "蓝牙已启用"
+
+#:
+msgid "SCAN FOR DEVICES"
+msgstr "扫描设备"
+
+#:
+msgid "CONNECT KNOWN DEVICE"
+msgstr "连接已知设备"
+
+#:
+msgid "DISCONNECT DEVICE"
+msgstr "断开设备"
+
+#:
+msgid "FORGET DEVICE"
+msgstr "忘记设备"
+
+#:
+msgid "SCANNING FOR BLUETOOTH DEVICES"
+msgstr "正在扫描蓝牙设备"
+
+#:
+msgid "UNKNOWN"
+msgstr "未知"
+
+#:
+msgid "NO DEVICES FOUND"
+msgstr "未找到设备"
+
+#:
+msgid "BLUETOOTH NEARBY"
+msgstr "附近的蓝牙设备"
+
+#:
+msgid "RESCAN"
+msgstr "重新扫描"
+
+#:
+msgid "DEVICE"
+msgstr "设备"
+
+#:
+msgid "UNABLE TO CONNECT TO"
+msgstr "无法连接"
+
+#:
+msgid "ENSURE DEVICE IS IN PAIRING MODE"
+msgstr "请确保设备处于配对模式"
+
+#:
+msgid "NO KNOWN DEVICES"
+msgstr "没有已知设备"
+
+#:
+msgid "NOTHING IS CONNECTED"
+msgstr "没有已连接的设备"
+
+#:
+msgid "DISCONNECTING"
+msgstr "正在断开"
+
+#:
+msgid "DISCONNECTED"
+msgstr "已断开"
+
+#:
+msgid "UNABLE TO DISCONNECT"
+msgstr "无法断开"
+
+#:
+msgid "NOTHING TO DELETE"
+msgstr "没有可删除的内容"
+
+#:
+msgid "DEVICE FORGOTTEN"
+msgstr "设备已忘记"
+
+#:
+msgid "BLUETOOTH SCRIPTS NOT FOUND"
+msgstr "未找到蓝牙脚本"
+
+#:
+msgid "INTERNET REQUIRED"
+msgstr "需要互联网连接"
+
+#:
+msgid "CONNECT TO A NETWORK TO INSTALL BLUETOOTH COMPONENTS"
+msgstr "请连接网络以安装蓝牙组件"
+
+#:
+msgid "BLUETOOTH INSTALL FAILED"
+msgstr "蓝牙安装失败"
+
+#:
+msgid "BLUETOOTH INSTALLED"
+msgstr "蓝牙已安装"

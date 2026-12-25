@@ -1,0 +1,45 @@
+#!/bin/bash
+
+. /usr/local/bin/buttonmon.sh
+
+echo "VAR=davstation" > /home/ark/.config/KILLIT
+sudo systemctl restart killer_daemon.service
+
+filename=$(basename "$3")
+filename="${filename%.*}"
+
+directory=$(dirname "$3" | cut -d "/" -f2)
+
+mkdir -p "$HOME/.local/share/davstation"
+
+if [ ! -d "/$directory/psx/davstation_savestates" ]; then
+    mkdir -p "/$directory/psx/davstation_savestates"
+fi
+
+if [ -d "$HOME/.local/share/davstation/savestates" ]; then
+    rm -rf "$HOME/.local/share/davstation/savestates"
+fi
+
+if [ -f "$HOME/.local/share/davstation/settings.ini" ]; then
+  if [[ $directory == "roms2" ]]; then
+   sed -i '/\/roms\//s//\/roms2\//g' $HOME/.local/share/davstation/settings.ini
+  else
+   sed -i '/\/roms2\//s//\/roms\//g' $HOME/.local/share/davstation/settings.ini
+  fi
+  sed -i "/^\[BIOS\]/,/^\[/s|^SearchDirectory = .*$|SearchDirectory = /$directory/bios|" $HOME/.local/share/davstation/settings.ini  
+fi
+
+if [ ! -f "$HOME/.local/share/davstation/settings.ini" ]; then
+  # First run: the default settings use the relative "bios" folder, point it at the device BIOS folder.
+  rmdir "$HOME/.local/share/davstation/bios" 2>/dev/null
+  if [ ! -e "$HOME/.local/share/davstation/bios" ] || [ -L "$HOME/.local/share/davstation/bios" ]; then
+    ln -sfn "/$directory/bios" "$HOME/.local/share/davstation/bios"
+  fi
+fi
+
+ln -sfv "/$directory/psx/davstation" "$HOME/.local/share/davstation/savestates"
+ln -sf /opt/inttools/gamecontrollerdb.txt "$HOME/.local/share/davstation/gamecontrollerdb.txt"
+
+/opt/davstation/davstation -- "${3}" > /opt/davstation/davstation.log 2>&1
+
+sudo systemctl stop killer_daemon.service

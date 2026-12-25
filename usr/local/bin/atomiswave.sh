@@ -6,12 +6,14 @@ if  [[ $1 == "retroarch" ]]; then
 /usr/local/bin/"$1" -L /home/ark/.config/"$1"/cores/"$2"_libretro.so "$3"
 elif [[ $1 == "retroarch32" ]]; then
 /usr/local/bin/"$1" -L /home/ark/.config/"$1"/cores/"$2"_libretro.so "$3"
-elif [[ $1 == "standalone-Flycast" ]]; then
-echo "VAR=flycast" > /home/ark/.config/KILLIT
+elif [[ $1 == "davcast" ]]; then
+echo "VAR=davcast" > /home/ark/.config/KILLIT
 sudo systemctl restart killer_daemon.service
-rm -rf "/home/ark/.local/share/flycast"
+[ -d /home/ark/.local/share/davcast ] && [ ! -L /home/ark/.local/share/davcast ] && rmdir /home/ark/.local/share/davcast 2>/dev/null
 directory=$(dirname "$2" | cut -d "/" -f2)
-ln -sf "/$directory/bios/dc" "/home/ark/.local/share/flycast"
+davcastdirectory="/$directory/dreamcast/davcast"
+mkdir -p "$davcastdirectory"
+ln -sfn "$davcastdirectory" "/home/ark/.local/share/davcast"
 if [[ -e "/dev/input/by-path/platform-ff300000.usb-usb-0:1.2:1.0-event-joystick" ]]; then
   sdl_controllerconfig="03000000091200000031000011010000,OpenSimHardware OSH PB Controller,a:b0,b:b1,x:b2,y:b3,leftshoulder:b4,rightshoulder:b5,dpdown:h0.4,dpleft:h0.8,dpright:h0.2,dpup:h0.1,leftx:a0~,lefty:a1~,leftstick:b8,lefttrigger:b10,rightstick:b9,back:b7,start:b6,rightx:a2,righty:a3,righttrigger:b11,platform:Linux,"
 elif [[ -e "/dev/input/by-path/platform-odroidgo2-joypad-event-joystick" ]]; then
@@ -27,19 +29,12 @@ elif [[ -e "/dev/input/by-path/platform-singleadc-joypad-event-joystick" ]]; the
 else
   sdl_controllerconfig="19000000030000000300000002030000,gameforce_gamepad,leftstick:b14,rightx:a3,leftshoulder:b4,start:b9,lefty:a0,dpup:b10,righty:a2,a:b0,b:b1,guide:b16,dpdown:b11,rightshoulder:b5,righttrigger:b7,rightstick:b15,dpright:b13,x:b3,back:b8,leftx:a1,y:b2,dpleft:b12,lefttrigger:b6,platform:Linux,"
 fi
-SDL_GAMECONTROLLERCONFIG="$sdl_controllerconfig" /opt/flycastsa/flycast "$2"
+SDL_GAMECONTROLLERCONFIG="$sdl_controllerconfig" /opt/davcast/davcast "$2"
 sudo systemctl stop killer_daemon.service
 sudo systemctl restart ogage &
 elif [[ $1 == "retrorun" ]]; then
 if [[ -e "/dev/input/by-path/platform-ff300000.usb-usb-0:1.2:1.0-event-joystick" ]]; then
-  #sudo rm /dev/input/by-path/platform-odroidgo2-joypad-event-joystick || true
-  #echo 'creating fake joypad'
-  #sudo /usr/local/bin/rg351p-js2xbox --silent -t oga_joypad &
-  #sleep 0.2
-  #sudo ln -s /dev/input/event4 /dev/input/by-path/platform-odroidgo2-joypad-event-joystick
-  #sudo chmod 777 /dev/input/by-path/platform-odroidgo2-joypad-event-joystick
-  #sleep 0.2
-  ESUDO="sudo --preserve-env=DEVICE_NAME"
+   ESUDO="sudo --preserve-env=DEVICE_NAME"
   DEVICENAME="RG351V"
 elif compgen -G "/boot/rk3566*" > /dev/null; then
   if test ! -z "$(grep "RG353V" /home/ark/.config/.DEVICE | tr -d '\0')"
@@ -64,18 +59,6 @@ DEVICENAME="RG351P"
 fi
 export DEVICE_NAME="${DEVICENAME}"
 
-#CURRUMBLESET="$(grep "retrorun_rumble_type = " /home/ark/.config/retrorun.cfg | cut -c24-)"
-
-#if [[ ${DEVICENAME} == "RG503" ]]; then
-  #if [[ ${CURRUMBLESET} != "event" ]]; then
-    #sed -i "/retrorun_rumble_type \=/c\retrorun_rumble_type \= event" /home/ark/.config/retrorun.cfg
-  #fi
-#else
-  #if [[ ${CURRUMBLESET} != "pwm" ]]; then
-    #sed -i "/retrorun_rumble_type \=/c\retrorun_rumble_type \= pwm" /home/ark/.config/retrorun.cfg
-  #fi
-#fi
-
 directory=$(dirname "$3" | cut -d "/" -f2)
 CURDIRECTORYSET="$(grep "retrorun_screenshot_folder = " /home/ark/.config/retrorun.cfg | cut -d "/" -f2-3)"
 if [[ "${CURDIRECTORYSET}" != "${directory}/atomiswave" ]]; then
@@ -84,11 +67,6 @@ fi
 
 $ESUDO /usr/local/bin/retrorun -c /home/ark/.config/retrorun.cfg --triggers -s /$directory/atomiswave -d /$directory/bios /home/ark/.config/retroarch/cores/"$2"_libretro.so "$3"
 
-#if [[ -e "/dev/input/by-path/platform-ff300000.usb-usb-0:1.2:1.0-event-joystick" ]]; then
-  #sleep 0.5
-  #sudo rm /dev/input/by-path/platform-odroidgo2-joypad-event-joystick
-  #sudo kill $(pidof rg351p-js2xbox)
-#fi
 printf "\033c" >> /dev/tty1
 else
 if [[ -e "/dev/input/by-path/platform-ff300000.usb-usb-0:1.2:1.0-event-joystick" ]]; then
@@ -124,18 +102,6 @@ DEVICENAME="RG351P"
 fi
 export DEVICE_NAME="${DEVICENAME}"
 
-#CURRUMBLESET="$(grep "retrorun_rumble_type = " /home/ark/.config/retrorun.cfg | cut -c24-)"
-
-#if [[ ${DEVICENAME} == "RG503" ]]; then
-  #if [[ ${CURRUMBLESET} != "event" ]]; then
-    #sed -i "/retrorun_rumble_type \=/c\retrorun_rumble_type \= event" /home/ark/.config/retrorun.cfg
-  #fi
-#else
-  #if [[ ${CURRUMBLESET} != "pwm" ]]; then
-    #sed -i "/retrorun_rumble_type \=/c\retrorun_rumble_type \= pwm" /home/ark/.config/retrorun.cfg
-  #fi
-#fi
-
 directory=$(dirname "$3" | cut -d "/" -f2)
 CURDIRECTORYSET="$(grep "retrorun_screenshot_folder = " /home/ark/.config/retrorun.cfg | cut -d "/" -f2-3)"
 if [[ "${CURDIRECTORYSET}" != "${directory}/atomiswave" ]]; then
@@ -144,10 +110,5 @@ fi
 
 ALSOFT_DRIVERS=alsa $ESUDO /usr/local/bin/retrorun32 -c /home/ark/.config/retrorun.cfg --triggers -s /$directory/atomiswave -d /$directory/bios /home/ark/.config/retroarch32/cores/"$2"_libretro.so "$3"
 
-#if [[ -e "/dev/input/by-path/platform-ff300000.usb-usb-0:1.2:1.0-event-joystick" ]]; then
-  #sleep 0.5
-  #sudo rm /dev/input/by-path/platform-odroidgo2-joypad-event-joystick
-  #sudo kill $(pidof rg351p-js2xbox)
-#fi
 printf "\033c" >> /dev/tty1
 fi

@@ -4321,3 +4321,135 @@ msgstr "閃爍"
 #:
 msgid "FOG"
 msgstr "霧"
+
+#:
+msgid "THEME GALLERY"
+msgstr "主題圖庫"
+
+#:
+msgid "BLUETOOTH SETTINGS"
+msgstr "藍牙設定"
+
+#:
+msgid "SHOW BLUETOOTH"
+msgstr "顯示藍牙"
+
+#:
+msgid "BLUETOOTH DISABLED"
+msgstr "藍牙已停用"
+
+#:
+msgid "ENABLE IT FIRST"
+msgstr "請先啟用"
+
+#:
+msgid "CURRENT DEVICE"
+msgstr "目前裝置"
+
+#:
+msgid "DEVICE MAC"
+msgstr "裝置 MAC"
+
+#:
+msgid "DEVICE TYPE"
+msgstr "裝置類型"
+
+#:
+msgid "BLUETOOTH ENABLED"
+msgstr "藍牙已啟用"
+
+#:
+msgid "SCAN FOR DEVICES"
+msgstr "掃描裝置"
+
+#:
+msgid "CONNECT KNOWN DEVICE"
+msgstr "連線已知裝置"
+
+#:
+msgid "DISCONNECT DEVICE"
+msgstr "中斷裝置連線"
+
+#:
+msgid "FORGET DEVICE"
+msgstr "忘記裝置"
+
+#:
+msgid "SCANNING FOR BLUETOOTH DEVICES"
+msgstr "正在掃描藍牙裝置"
+
+#:
+msgid "UNKNOWN"
+msgstr "未知"
+
+#:
+msgid "NO DEVICES FOUND"
+msgstr "找不到裝置"
+
+#:
+msgid "BLUETOOTH NEARBY"
+msgstr "附近的藍牙裝置"
+
+#:
+msgid "RESCAN"
+msgstr "重新掃描"
+
+#:
+msgid "DEVICE"
+msgstr "裝置"
+
+#:
+msgid "UNABLE TO CONNECT TO"
+msgstr "無法連線"
+
+#:
+msgid "ENSURE DEVICE IS IN PAIRING MODE"
+msgstr "請確認裝置處於配對模式"
+
+#:
+msgid "NO KNOWN DEVICES"
+msgstr "沒有已知裝置"
+
+#:
+msgid "NOTHING IS CONNECTED"
+msgstr "沒有已連線的裝置"
+
+#:
+msgid "DISCONNECTING"
+msgstr "正在中斷連線"
+
+#:
+msgid "DISCONNECTED"
+msgstr "已中斷連線"
+
+#:
+msgid "UNABLE TO DISCONNECT"
+msgstr "無法中斷連線"
+
+#:
+msgid "NOTHING TO DELETE"
+msgstr "沒有可刪除的項目"
+
+#:
+msgid "DEVICE FORGOTTEN"
+msgstr "裝置已忘記"
+
+#:
+msgid "BLUETOOTH SCRIPTS NOT FOUND"
+msgstr "找不到藍牙指令碼"
+
+#:
+msgid "INTERNET REQUIRED"
+msgstr "需要網際網路連線"
+
+#:
+msgid "CONNECT TO A NETWORK TO INSTALL BLUETOOTH COMPONENTS"
+msgstr "請連線網路以安裝藍牙元件"
+
+#:
+msgid "BLUETOOTH INSTALL FAILED"
+msgstr "藍牙安裝失敗"
+
+#:
+msgid "BLUETOOTH INSTALLED"
+msgstr "藍牙已安裝"

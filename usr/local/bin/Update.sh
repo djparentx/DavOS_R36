@@ -8,7 +8,7 @@ fi
 
 printf "\nChecking for updates.  Please wait..."
 
-LOG_FILE="/home/ark/djp-update.log"
+LOG_FILE="/home/ark/davos-update.log"
 
 if [ -f "$LOG_FILE" ]; then
   sudo rm "$LOG_FILE"
@@ -16,7 +16,7 @@ fi
 
 sudo timedatectl set-ntp 1
 
-LOCATION="https://raw.githubusercontent.com/djparentx/dArkOSen-updates/main"
+LOCATION="https://raw.githubusercontent.com/djparentx/DavOS-updates/main"
 
 wget -t 3 -T 60 --no-check-certificate "$LOCATION"/LICENSE -O /dev/shm/LICENSE -a "$LOG_FILE"
 if [ $? -ne 0 ]; then
@@ -25,21 +25,21 @@ if [ $? -ne 0 ]; then
   exit 1
 fi
 
-wget -t 3 -T 60 --no-check-certificate "$LOCATION"/dArkOSen-Update.sh -O /home/ark/dArkOSen-Update.sh -a "$LOG_FILE" || sudo rm -f /home/ark/dArkOSen-Update.sh
+wget -t 3 -T 60 --no-check-certificate "$LOCATION"/DavOS-Update.sh -O /home/ark/DavOS-Update.sh -a "$LOG_FILE" || sudo rm -f /home/ark/DavOS-Update.sh
 if [ $? -ne 0 ]; then
   sudo msgbox "Looks like OTA updating is currently down or your wifi or internet connection is not functioning correctly."
   printf "There was an error with attempting this update." | tee -a "$LOG_FILE"
   exit 1
 fi
 
-sudo chmod -v 777 /home/ark/dArkOSen-Update.sh | tee -a "$LOG_FILE"
-/home/ark/dArkOSen-Update.sh
+sudo chmod -v 777 /home/ark/DavOS-Update.sh | tee -a "$LOG_FILE"
+/home/ark/DavOS-Update.sh
 
 if [ $? -ne 187 ]; then
   sudo msgbox "There was an error with attempting this update.  Did you make sure to enable your wifi and connect to a wifi network?  If so, enable remote services in options and try to update again."
   printf "There was an error with attempting this update." | tee -a "$LOG_FILE"
-  if [ -f /home/ark/dArkOSen-Update.sh ]; then
-    rm /home/ark/dArkOSen-Update.sh
+  if [ -f /home/ark/DavOS-Update.sh ]; then
+    rm /home/ark/DavOS-Update.sh
   fi
 fi
 

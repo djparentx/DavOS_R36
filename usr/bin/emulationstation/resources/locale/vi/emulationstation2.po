@@ -2631,3 +2631,135 @@ msgstr "SƯƠNG MÙ"
 #:
 msgid "VOLUME"
 msgstr "ÂM LƯỢNG"
+
+#:
+msgid "THEME GALLERY"
+msgstr "THƯ VIỆN GIAO DIỆN"
+
+#:
+msgid "BLUETOOTH SETTINGS"
+msgstr "CÀI ĐẶT BLUETOOTH"
+
+#:
+msgid "SHOW BLUETOOTH"
+msgstr "HIỆN BLUETOOTH"
+
+#:
+msgid "BLUETOOTH DISABLED"
+msgstr "BLUETOOTH ĐÃ TẮT"
+
+#:
+msgid "ENABLE IT FIRST"
+msgstr "HÃY BẬT TRƯỚC"
+
+#:
+msgid "CURRENT DEVICE"
+msgstr "THIẾT BỊ HIỆN TẠI"
+
+#:
+msgid "DEVICE MAC"
+msgstr "MAC THIẾT BỊ"
+
+#:
+msgid "DEVICE TYPE"
+msgstr "LOẠI THIẾT BỊ"
+
+#:
+msgid "BLUETOOTH ENABLED"
+msgstr "BẬT BLUETOOTH"
+
+#:
+msgid "SCAN FOR DEVICES"
+msgstr "QUÉT THIẾT BỊ"
+
+#:
+msgid "CONNECT KNOWN DEVICE"
+msgstr "KẾT NỐI THIẾT BỊ ĐÃ BIẾT"
+
+#:
+msgid "DISCONNECT DEVICE"
+msgstr "NGẮT KẾT NỐI THIẾT BỊ"
+
+#:
+msgid "FORGET DEVICE"
+msgstr "QUÊN THIẾT BỊ"
+
+#:
+msgid "SCANNING FOR BLUETOOTH DEVICES"
+msgstr "ĐANG QUÉT THIẾT BỊ BLUETOOTH"
+
+#:
+msgid "UNKNOWN"
+msgstr "KHÔNG RÕ"
+
+#:
+msgid "NO DEVICES FOUND"
+msgstr "KHÔNG TÌM THẤY THIẾT BỊ"
+
+#:
+msgid "BLUETOOTH NEARBY"
+msgstr "BLUETOOTH GẦN ĐÂY"
+
+#:
+msgid "RESCAN"
+msgstr "QUÉT LẠI"
+
+#:
+msgid "DEVICE"
+msgstr "THIẾT BỊ"
+
+#:
+msgid "UNABLE TO CONNECT TO"
+msgstr "KHÔNG THỂ KẾT NỐI VỚI"
+
+#:
+msgid "ENSURE DEVICE IS IN PAIRING MODE"
+msgstr "HÃY ĐẢM BẢO THIẾT BỊ Ở CHẾ ĐỘ GHÉP NỐI"
+
+#:
+msgid "NO KNOWN DEVICES"
+msgstr "KHÔNG CÓ THIẾT BỊ ĐÃ BIẾT"
+
+#:
+msgid "NOTHING IS CONNECTED"
+msgstr "KHÔNG CÓ THIẾT BỊ NÀO ĐƯỢC KẾT NỐI"
+
+#:
+msgid "DISCONNECTING"
+msgstr "ĐANG NGẮT KẾT NỐI"
+
+#:
+msgid "DISCONNECTED"
+msgstr "ĐÃ NGẮT KẾT NỐI"
+
+#:
+msgid "UNABLE TO DISCONNECT"
+msgstr "KHÔNG THỂ NGẮT KẾT NỐI"
+
+#:
+msgid "NOTHING TO DELETE"
+msgstr "KHÔNG CÓ GÌ ĐỂ XÓA"
+
+#:
+msgid "DEVICE FORGOTTEN"
+msgstr "ĐÃ QUÊN THIẾT BỊ"
+
+#:
+msgid "BLUETOOTH SCRIPTS NOT FOUND"
+msgstr "KHÔNG TÌM THẤY SCRIPT BLUETOOTH"
+
+#:
+msgid "INTERNET REQUIRED"
+msgstr "CẦN CÓ INTERNET"
+
+#:
+msgid "CONNECT TO A NETWORK TO INSTALL BLUETOOTH COMPONENTS"
+msgstr "HÃY KẾT NỐI MẠNG ĐỂ CÀI ĐẶT CÁC THÀNH PHẦN BLUETOOTH"
+
+#:
+msgid "BLUETOOTH INSTALL FAILED"
+msgstr "CÀI ĐẶT BLUETOOTH THẤT BẠI"
+
+#:
+msgid "BLUETOOTH INSTALLED"
+msgstr "ĐÃ CÀI ĐẶT BLUETOOTH"

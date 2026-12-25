@@ -4323,3 +4323,135 @@ msgstr "МЕРЦАНИЕ"
 #:
 msgid "FOG"
 msgstr "ТУМАН"
+
+#:
+msgid "THEME GALLERY"
+msgstr "ГАЛЕРЕЯ ТЕМ"
+
+#:
+msgid "BLUETOOTH SETTINGS"
+msgstr "НАСТРОЙКИ BLUETOOTH"
+
+#:
+msgid "SHOW BLUETOOTH"
+msgstr "ПОКАЗЫВАТЬ BLUETOOTH"
+
+#:
+msgid "BLUETOOTH DISABLED"
+msgstr "BLUETOOTH ВЫКЛЮЧЕН"
+
+#:
+msgid "ENABLE IT FIRST"
+msgstr "СНАЧАЛА ВКЛЮЧИТЕ ЕГО"
+
+#:
+msgid "CURRENT DEVICE"
+msgstr "ТЕКУЩЕЕ УСТРОЙСТВО"
+
+#:
+msgid "DEVICE MAC"
+msgstr "MAC УСТРОЙСТВА"
+
+#:
+msgid "DEVICE TYPE"
+msgstr "ТИП УСТРОЙСТВА"
+
+#:
+msgid "BLUETOOTH ENABLED"
+msgstr "BLUETOOTH ВКЛЮЧЕН"
+
+#:
+msgid "SCAN FOR DEVICES"
+msgstr "ПОИСК УСТРОЙСТВ"
+
+#:
+msgid "CONNECT KNOWN DEVICE"
+msgstr "ПОДКЛЮЧИТЬ ИЗВЕСТНОЕ УСТРОЙСТВО"
+
+#:
+msgid "DISCONNECT DEVICE"
+msgstr "ОТКЛЮЧИТЬ УСТРОЙСТВО"
+
+#:
+msgid "FORGET DEVICE"
+msgstr "ЗАБЫТЬ УСТРОЙСТВО"
+
+#:
+msgid "SCANNING FOR BLUETOOTH DEVICES"
+msgstr "ПОИСК BLUETOOTH-УСТРОЙСТВ"
+
+#:
+msgid "UNKNOWN"
+msgstr "НЕИЗВЕСТНО"
+
+#:
+msgid "NO DEVICES FOUND"
+msgstr "УСТРОЙСТВА НЕ НАЙДЕНЫ"
+
+#:
+msgid "BLUETOOTH NEARBY"
+msgstr "BLUETOOTH РЯДОМ"
+
+#:
+msgid "RESCAN"
+msgstr "ИСКАТЬ СНОВА"
+
+#:
+msgid "DEVICE"
+msgstr "УСТРОЙСТВО"
+
+#:
+msgid "UNABLE TO CONNECT TO"
+msgstr "НЕ УДАЛОСЬ ПОДКЛЮЧИТЬСЯ К"
+
+#:
+msgid "ENSURE DEVICE IS IN PAIRING MODE"
+msgstr "УБЕДИТЕСЬ, ЧТО УСТРОЙСТВО В РЕЖИМЕ СОПРЯЖЕНИЯ"
+
+#:
+msgid "NO KNOWN DEVICES"
+msgstr "НЕТ ИЗВЕСТНЫХ УСТРОЙСТВ"
+
+#:
+msgid "NOTHING IS CONNECTED"
+msgstr "НИЧЕГО НЕ ПОДКЛЮЧЕНО"
+
+#:
+msgid "DISCONNECTING"
+msgstr "ОТКЛЮЧЕНИЕ"
+
+#:
+msgid "DISCONNECTED"
+msgstr "ОТКЛЮЧЕНО"
+
+#:
+msgid "UNABLE TO DISCONNECT"
+msgstr "НЕ УДАЛОСЬ ОТКЛЮЧИТЬ"
+
+#:
+msgid "NOTHING TO DELETE"
+msgstr "НЕЧЕГО УДАЛЯТЬ"
+
+#:
+msgid "DEVICE FORGOTTEN"
+msgstr "УСТРОЙСТВО ЗАБЫТО"
+
+#:
+msgid "BLUETOOTH SCRIPTS NOT FOUND"
+msgstr "СКРИПТЫ BLUETOOTH НЕ НАЙДЕНЫ"
+
+#:
+msgid "INTERNET REQUIRED"
+msgstr "ТРЕБУЕТСЯ ИНТЕРНЕТ"
+
+#:
+msgid "CONNECT TO A NETWORK TO INSTALL BLUETOOTH COMPONENTS"
+msgstr "ПОДКЛЮЧИТЕСЬ К СЕТИ, ЧТОБЫ УСТАНОВИТЬ КОМПОНЕНТЫ BLUETOOTH"
+
+#:
+msgid "BLUETOOTH INSTALL FAILED"
+msgstr "НЕ УДАЛОСЬ УСТАНОВИТЬ BLUETOOTH"
+
+#:
+msgid "BLUETOOTH INSTALLED"
+msgstr "BLUETOOTH УСТАНОВЛЕН"
